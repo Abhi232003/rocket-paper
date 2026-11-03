@@ -37,3 +37,4 @@ date,day,direction,gap_pct,entry_time,nifty_entry,nifty_exit,option_type,sold_st
 2026-10-13,Tuesday,Bullish,0.154,13:45,22556.7,22702.05,PE,22550.0,22350.0,200.0,23.15,1.4,0.0,0.0,0.8,0.35,21.75,1413.75,11586.25,Time Exit,15:15,1384.5,111.16,1273.34,10.99,market_data_full,completed,87 checks
 2026-10-20,Tuesday,Bearish,-0.395,,22888.95,,,,,,,,,,,,,,,,,,,,,token_not_found,no_option_tokens,
 2026-10-27,Tuesday,Bullish,0.215,13:41,22702.55,22722.8,PE,22750.0,22550.0,200.0,73.65,6.35,0.0,0.0,33.1,1.2,67.3,4374.5,8625.5,TP,14:36,2301.0,149.0,2152.0,24.95,market_data_full,completed,55 checks
+2026-11-03,Tuesday,Bearish,-0.06,13:36,23736.75,23731.85,CE,23750.0,23950.0,200.0,32.05,1.6,0.0,0.0,17.35,0.35,30.45,1979.25,11020.75,Time Exit,15:15,874.25,117.37,756.88,6.87,market_data_full,completed,98 checks
