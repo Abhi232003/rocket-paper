@@ -7,7 +7,7 @@ Automated Nifty 0-DTE credit spread paper trader. Runs every Tuesday on GitHub A
 <!-- STATS_START -->
 | Trades | Win Rate | Total P&L | Avg P&L | Max DD | Streak |
 |:------:|:--------:|:---------:|:-------:|:------:|:------:|
-| 32 | 69% (22W/10L) | Rs -32,532 | Rs -1,017 | Rs 54,024 | 4W |
+| 33 | 70% (23W/10L) | Rs -30,514 | Rs -925 | Rs 54,024 | 5W |
 <!-- STATS_END -->
 
 ---
@@ -23,14 +23,14 @@ Automated Nifty 0-DTE credit spread paper trader. Runs every Tuesday on GitHub A
 <!-- LAST_TRADE_START -->
 | Field | Value |
 |-------|-------|
-| Date | 2026-11-03 (Tuesday) |
-| Direction | Bearish |
-| Spread | CE 23750/23950 (4-wide) |
-| Credit | Rs 1,979 |
-| Risk | Rs 11,021 |
-| Exit | Time Exit at 15:15 |
-| Nifty | 23737 -> 23732 |
-| Result | **W Rs +757 (+6.9%)** |
+| Date | 2026-11-17 (Tuesday) |
+| Direction | Bullish |
+| Spread | PE 25400/25200 (4-wide) |
+| Credit | Rs 2,577 |
+| Risk | Rs 10,423 |
+| Exit | TP at 14:06 |
+| Nifty | 25393 -> 25466 |
+| Result | **W Rs +2,017 (+19.4%)** |
 <!-- LAST_TRADE_END -->
 
 ---
